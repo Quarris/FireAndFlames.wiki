@@ -1,1 +1,0 @@
-Crucible is a multiblock that allows you to smelt, alloy and cast fluids into items
