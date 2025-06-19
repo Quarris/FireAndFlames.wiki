@@ -61,3 +61,10 @@ Higher heat levels also provide speed bonuses for smelting and alloying operatio
 *Heat display in the crucible interface showing current temperature*
 
 ---
+
+## JEI Integration
+
+Fire and Flames provides full integration with Just Enough Items (JEI). All recipe types - crucible smelting, alloying, table casting, basin casting, and entity melting - are displayed in JEI with their heat requirements, fluid amounts, and timing information.
+
+![JEI Integration](https://i.imgur.com/TXJ6y18.png)  
+*JEI showing the Crucible recipe category with smelting recipes and heat requirements*
