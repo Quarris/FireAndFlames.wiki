@@ -14,10 +14,10 @@ Fire and Flames is a Minecraft mod that introduces a sophisticated metallurgy sy
 
 The Player Guide covers everything you need to know to get started with Fire and Flames:
 
-- **[General Overview](https://claude.ai/chat/Fire-and-Flames-Player-Guide.md)** - Overview and getting started
-- **[Crucible Construction](https://claude.ai/chat/Crucible-Construction.md)** - Building multiblock crucibles
-- **[Crucible Usage](https://claude.ai/chat/Crucible-Usage.md)** - Operating your crucible for smelting and alloying
-- **[Casting Guide](https://claude.ai/chat/Casting-Guide.md)** - Using casting tables and basins
+- **[General Overview](https://github.com/Quarris/FireAndFlames/wiki/Player-Guide)** - Overview and getting started
+- **[Crucible Construction](https://github.com/Quarris/FireAndFlames/wiki/Crucible-Construction-Guide)** - Building multiblock crucibles
+- **[Crucible Usage](https://github.com/Quarris/FireAndFlames/wiki/Crucible-Usage-Guide)** - Operating your crucible for smelting and alloying
+- **[Casting Guide](https://github.com/Quarris/FireAndFlames/wiki/Casting-Guide)** - Using casting tables and basins
 
 ### 🔧 Modpack Developer Guide
 
